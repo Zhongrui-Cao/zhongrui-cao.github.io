@@ -2,6 +2,7 @@ baseURL = 'https://zhongrui-cao.github.io/'
 languageCode = 'en-us'
 title = 'Leo Cao 曹钟瑞'
 theme = 'typo'
+summaryLength = 10000
 
 # Google analytics code
 # googleAnalytics = "G-xxxxxxxxx"
@@ -24,9 +25,9 @@ hideHeader = false
 # Intro on main page, content is markdown
 # homeIntroTitle = 'Hi!'
 homeIntroContent = """
-I am a second year CS PhD student at UW Madison.
+I am a third year CS PhD student at UW Madison.
 I am fortunate to work in the [Wisc Privacy Lab](https://wiscprivacy.com/), advised by [Prof. Kassem Fawaz](https://kassemfawaz.com).
-I'm currently excited about reverse engineering mobile and web applications for privacy, and extracting ML models from them.
+I'm currently excited about reverse engineering mobile and web applications for privacy and auditing deployed AI systems.
 Before this, I got my BS/MS from UC San Diego.
 I was lucky to work with [Prof. Earlence Fernandes](https://earlence.com) in the [cryptosec](https://cryptosec.ucsd.edu/) group on building better authorization systems for cloud apps.
 """
@@ -55,22 +56,22 @@ url = "https://www.linkedin.com/in/zhongrui-cao-689083153/"
 name = "github"
 url = "https://github.com/Zhongrui-Cao"
 
-# Main menu pages
-[[params.menu]]
-name = "home"
-url = "/"
-
-[[params.menu]]
-name = "posts"
-url = "/posts"
-
-[[params.menu]]
-name = "publications"
-url = "/publications"
-
-[[params.menu]]
-name = "about"
-url = "/about"
+# Main menu pages (commented out to keep a clean single-page layout)
+# [[params.menu]]
+# name = "home"
+# url = "/"
+#
+# [[params.menu]]
+# name = "posts"
+# url = "/posts"
+#
+# [[params.menu]]
+# name = "publications"
+# url = "/publications"
+#
+# [[params.menu]]
+# name = "about"
+# url = "/about"
 
 # Syntax highlight on code blocks
 [markup]

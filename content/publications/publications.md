@@ -1,6 +1,13 @@
 ---
 type: "page" 
 --- 
+**Age Against the Machine: Offline Model Extraction, Evaluation, and Evasion for Production Biometric Age Assurance Systems**\
+**Leo Cao**, Madelyne Xiao, Jack West, Jonathan Mayer, Sarah Scheffler, Kassem Fawaz.  
+*To Appear at 36th USENIX Security Symposium (USENIX Security 27)*. Denver, CO.  
+[**[Paper TBA]**]() [**[Code TBA]**]()
+ 
+<br>
+
 **Analysis of Always-Listening Services on Android**\
 **Leo Cao**, Jack West, Kassem Fawaz.  
 [*ACM MobiSys 2026*](https://www.sigmobile.org/mobisys/2026/accepted_papers/). Cambridge, UK.  
